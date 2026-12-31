@@ -11,6 +11,7 @@
   window.BACK = () => {
     if (sp.isConnected && !sp.classList.contains("off")) return off(), 1;
     if (d("cfg").classList.contains("s") || d("day").classList.contains("s") || c.contains("shop")) return key("Escape"), 1;
+    if (c.contains("ldg")) return 1;
     if (c.contains("home")) return 0;
     if (c.contains("tale")) return d("tlx").click(), 1;
     if (c.contains("over")) return d("tohome").click(), 1;
