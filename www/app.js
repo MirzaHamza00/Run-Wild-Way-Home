@@ -20,7 +20,7 @@
   };
   // tap the word "Graphics" in the settings three times: speed and picture size on the screen
   let n = 0, t = 0;
-  d("cg").addEventListener("click", (e) => { n = e.timeStamp - t < 700 ? n + 1 : 1; t = e.timeStamp; if (n === 3) { n = 0; key("i"); } });
+  d("cg").addEventListener("click", (e) => { n = e.timeStamp - t < 700 ? n + 1 : 1; t = e.timeStamp; if (n === 3) { n = 0; key("Escape"); setTimeout(() => key("i"), 80); } });
   const A = window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.App;
   if (A) A.addListener("backButton", () => window.BACK() || A.minimizeApp());
 })();
